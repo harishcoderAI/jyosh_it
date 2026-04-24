@@ -1,0 +1,179 @@
+.iq-page { min-height: 100vh; }
+
+.iq-hero {
+  background: linear-gradient(135deg, #1a1a2e, #0f3460);
+  color: #fff;
+  padding: 70px 24px;
+  text-align: center;
+}
+
+.iq-hero h1 { font-size: 2.6rem; font-weight: 800; margin: 0 0 12px; }
+.iq-hero h1 span { color: #e94560; }
+.iq-hero p { color: #b0b8d1; font-size: 1.05rem; margin: 0 0 28px; }
+
+.iq-search {
+  width: 100%;
+  max-width: 520px;
+  padding: 14px 20px;
+  border-radius: 8px;
+  border: none;
+  font-size: 1rem;
+  outline: none;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+}
+
+.iq-body {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 24px;
+}
+
+/* Course Tabs */
+.iq-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.iq-tab {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 22px;
+  border-radius: 8px;
+  border: 2px solid #e0e0e0;
+  background: #fff;
+  color: #555;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.iq-tab:hover { border-color: #e94560; color: #e94560; }
+.iq-tab.active { background: #e94560; border-color: #e94560; color: #fff; }
+
+/* Level Tabs */
+.iq-levels {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+}
+
+.iq-level-btn {
+  padding: 10px 24px;
+  border-radius: 24px;
+  border: 2px solid #e0e0e0;
+  background: #fff;
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  color: #555;
+}
+
+.iq-level-btn.level-beginner.active     { background: #eafaf1; border-color: #27ae60; color: #27ae60; }
+.iq-level-btn.level-intermediate.active { background: #fff8e1; border-color: #f5a623; color: #f5a623; }
+.iq-level-btn.level-senior.active       { background: #fdf5f7; border-color: #e94560; color: #e94560; }
+
+.iq-level-btn:hover { border-color: #aaa; }
+.iq-level-lock { font-size: 0.8rem; }
+
+/* Lock Banner */
+.iq-lock-banner {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: #fff8e1;
+  border: 1px solid #f5a623;
+  border-left: 5px solid #f5a623;
+  padding: 18px 24px;
+  margin-bottom: 28px;
+  border-radius: 10px;
+}
+
+.iq-lock-icon { font-size: 2rem; flex-shrink: 0; }
+.iq-lock-banner strong { display: block; color: #1a1a2e; font-size: 1rem; margin-bottom: 4px; }
+.iq-lock-banner p { margin: 0; font-size: 0.9rem; color: #555; }
+.iq-lock-banner a { color: #e94560; font-weight: 700; text-decoration: none; }
+.iq-lock-banner a:hover { text-decoration: underline; }
+
+/* Question List */
+.iq-list { display: flex; flex-direction: column; gap: 10px; }
+
+.iq-item {
+  border: 1px solid #eee;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: box-shadow 0.2s;
+}
+
+.iq-item.open { box-shadow: 0 4px 20px rgba(233,69,96,0.1); border-color: rgba(233,69,96,0.3); }
+.iq-item.locked { background: #fafafa; }
+.iq-item.locked .iq-question { cursor: default; color: #999; }
+.iq-item.locked .iq-question:hover { background: #fafafa; }
+
+.iq-question {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 20px;
+  background: #fff;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #1a1a2e;
+  transition: background 0.2s;
+}
+
+.iq-question:hover { background: #fdf5f7; }
+.iq-item.open .iq-question { background: #fdf5f7; color: #e94560; }
+
+.iq-q-num {
+  font-size: 0.82rem;
+  color: #aaa;
+  font-weight: 700;
+  flex-shrink: 0;
+  min-width: 20px;
+}
+
+.iq-question span:nth-child(2) { flex: 1; }
+
+.iq-chevron { font-size: 0.7rem; color: #e94560; flex-shrink: 0; }
+
+.iq-answer {
+  padding: 16px 20px 20px 52px;
+  background: #fdf5f7;
+  font-size: 0.92rem;
+  color: #444;
+  line-height: 1.75;
+  border-top: 1px solid rgba(233,69,96,0.1);
+}
+
+.iq-locked-answer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 20px;
+  background: #f5f5f5;
+  border-top: 1px solid #eee;
+  font-size: 0.85rem;
+  color: #999;
+}
+
+.iq-locked-answer a { color: #e94560; font-weight: 600; text-decoration: none; }
+.iq-locked-answer a:hover { text-decoration: underline; }
+
+.iq-no-results { text-align: center; padding: 60px; color: #888; font-size: 1rem; }
+
+@media (max-width: 768px) {
+  .iq-hero h1 { font-size: 2rem; }
+  .iq-tab { font-size: 0.82rem; padding: 8px 14px; }
+  .iq-level-btn { font-size: 0.82rem; padding: 8px 16px; }
+  .iq-answer { padding-left: 20px; }
+}
